@@ -71,9 +71,6 @@
 // }
 
 
-
-
-
 // 5. Take two integers input a and b : a>b, and find the remainder when a is divided by b.
 
 // Formula :

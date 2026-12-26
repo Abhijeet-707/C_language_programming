@@ -60,7 +60,7 @@ int main(){
 //     float m2 = 35;
 //     float m3 = 28;
 //     float m4 = 32;
-//     float p = ((m1+m2+m3+m4)/160) * 100;
+//     float p = ((m1+m2+m3+m4)/160) * 100;  // In m1 to m4 Bracket is compulsory because if forget then first operation is m4/160 according to BODMAS
 //     printf("Percentage is : %f" , p);
 
 //     return 0;
